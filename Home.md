@@ -65,4 +65,6 @@ State any assumptions you have about this project.
 1- The expiration date is labeled on the product.
 
 2- The expiration date can be clearly read and detected.
+
+3- The products are categories of food. 
  
