@@ -67,4 +67,6 @@ State any assumptions you have about this project.
 2- The expiration date can be clearly read and detected.
 
 3- The products are categories of food. 
+
+4- The expiration date and the product details are printed correctly by the manufacturer.
  
