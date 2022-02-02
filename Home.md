@@ -50,6 +50,9 @@ Look forward for the next 10 to 13 weeks and plan out a set of target milestones
 
 Describe any risks that you see for this project, and how they will be track and monitored.
 
+1- Low performance that might slow the software progress; it can be monitored by using kanban board which helps to identify waste and optimize processes.
+2- Poor quality code can occur for a number of reasons; it can be monitored by code reviews and by setting clear coding standards and guides.
+
 ## Assumptions
 
 State any assumptions you have about this project.
