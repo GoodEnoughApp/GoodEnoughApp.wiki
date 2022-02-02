@@ -54,6 +54,15 @@ Describe any risks that you see for this project, and how they will be track and
 
 2- Poor quality code can occur for a number of reasons; it can be monitored by code reviews and by setting clear coding standards and guides.
 
+3- Fail to meet the schedule; can be monitored by planning poker to estimate a relative effort for each user story.
+
+4- Communication issues as we might not be able to frequently meet on campus. Accordingly, we can use online meeting tools such as Google Meetings and Zoom.
+
 ## Assumptions
 
 State any assumptions you have about this project.
+
+1- The expiration date is labeled on the product.
+
+2- The expiration date can be clearly read and detected.
+ 
