@@ -14,11 +14,11 @@ The roles vary for each type of product and, for small project teams, folks will
 	- José Cruz
 - Developers:
 	- Farah Elkourdi
-	- Kavish Sanghvi
 	- Jose Cruz
 	- Siddharth Gulati
 - DevOps:
-	- Kavish
+	- Kavish Sanghvi
+        - Viyeta Kansara
 	- José Cruz
 - Test Lead:
 	- Viyeta Kansara
