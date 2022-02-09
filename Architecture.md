@@ -25,6 +25,7 @@ The application is going to be a 3-layer application, SPA as the client, a serve
 - Expressjs
 - Prettier 
 - Jest/Mocha
+- CockroachDB (PostgreSQL)
 #### Infrastructure
 - Heroku
 
