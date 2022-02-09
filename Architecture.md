@@ -22,9 +22,9 @@ The application is going to be a 3-layer application, SPA as the client, a serve
 #### Languages
 JavaScript
 #### Tools
-Expressjs
-Prettier 
-Jest/Mocha
+- Expressjs
+- Prettier 
+- Jest/Mocha
 #### Infrastructure
 Heroku
 
