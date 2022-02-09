@@ -53,7 +53,7 @@ TBD
 
 | Requirement | Description |
 |:--|:--|
-| Capacity | The hosted server can handle up to 1,000 requests. |
+| Capacity |  |
 | Availability |  |
 | Performance |  |
 | Privacy | Password encryption and APIs authentication |
