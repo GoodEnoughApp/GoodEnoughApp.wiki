@@ -20,11 +20,13 @@ The application is going to be a 3-layer application, SPA as the client, a serve
 
 ### Back-end
 #### Languages
-TBD
+JavaScript
 #### Tools
-TBD
+Expressjs
+Prettier 
+Jest/Mocha
 #### Infrastructure
-TBD
+Heroku
 
 ## Solution design
 
