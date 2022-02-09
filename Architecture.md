@@ -1,6 +1,6 @@
 # Architecture
 ## Overview
-The application is going to be a 3-layer application, SPA as the client, a server and a CockroachDB database.
+The application is going to be a 3-layer application, SPA as the client, a server and a CockroachDB database, we also are going to use a scheduler to run a task everyday that is going to send the users a list of the products that are about to expired.
 
 ## Technology Stack
 ### Front-end
@@ -10,13 +10,21 @@ The application is going to be a 3-layer application, SPA as the client, a serve
 
 #### Tools
 - React
-	- React Router
-	- Workbox
+  - React Router
+  - Workbox
 - TSLint
 - Jest
 
 #### Infrastructure
 - Vercel 
+
+### Back-end
+#### Languages
+TBD
+#### Tools
+TBD
+#### Infrastructure
+TBD
 
 ## Solution design
 
@@ -42,5 +50,20 @@ The application is going to be a 3-layer application, SPA as the client, a serve
 | Usability | Metrics of contrast, Gestalt Principles are going to be used |
 | Security | HTTPS is going to be use as the transfer protocol |
 
+### Back-end
+
+| Requirement | Description |
+|:--|:--|
+| Capacity |  |
+| Availability |  |
+| Performance |  |
+| Privacy |  |
+| Quality |  |
+| Scalability |  |
+| Testability |  |
+| Security |  |
+
 ## Assumptions
-- The user is going to have a recent phone
+- The user is going to have a recent phone (Less than 3 years old)
+- The user is going to be in an area with good internet connection
+- The user is going to use a recent browser (Less than 2 years old)
