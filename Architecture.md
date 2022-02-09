@@ -20,13 +20,13 @@ The application is going to be a 3-layer application, SPA as the client, a serve
 
 ### Back-end
 #### Languages
-JavaScript
+- JavaScript
 #### Tools
 - Expressjs
 - Prettier 
 - Jest/Mocha
 #### Infrastructure
-Heroku
+- Heroku
 
 ## Solution design
 
