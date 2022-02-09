@@ -55,11 +55,10 @@ Heroku
 
 | Requirement | Description |
 |:--|:--|
-| Capacity |  |
-| Availability |  |
-| Performance |  |
+| Capacity | 1 Dyno (512MB RAM), CockroachDB - 5GB storage with 250M requests/month |
+| Availability | The application will be built on NodeJS and hosted on Heroku. The application will work with CockroachDB for database connections. |
 | Privacy | Password encryption and APIs authentication |
-| Scalability |  |
+| Scalability | CPU-intensive task(s) will be handled by using Redis(caching). Each feature will have a separate module that can be taken apart from the main module and be used as a standalone microservice. |
 | Testability | Automated testing including Unit and Integration tests. |
 | Security | The backend will be hosted on a secured server providing SSL. |
 | Quality | Data validation will be provided and the expiration date shall have a default value based on category type, to be used if the input data is missing. 
@@ -67,3 +66,4 @@ Heroku
 - The user is going to have a recent phone (Less than 3 years old)
 - The user is going to be in an area with a good internet connection
 - The user is going to use a recent browser (Less than 2 years old)
+- The application demand will not exceed cloud hosting free limits
