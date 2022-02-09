@@ -40,8 +40,8 @@ TBD
 | Requirement | Description |
 |:--|:--|
 | Accessibility | We are going to use semantic html, aria-labels, and titles in components to achieve accessibility |
-| Capacity | There is no an specific capacity in the application since it's a static website |
-| Availability | The application is going to be hosted on Vercel which will distribute it in a CDN, the application is going to rely on a local storage of the browser in case the application goes offline |
+| Capacity | There is no specific capacity in the application since it's a static website |
+| Availability | The application is going to be hosted on Vercel which will distribute it in a CDN, the application is going to rely on the local storage of the browser in case the application goes offline |
 | Performance | Most activities are going to run on the device to enable the application to work offline |
 | Privacy | Sensitive files are going to be hidden |
 | Scalability | The hosting platform will take care of scaling the application |
@@ -53,15 +53,15 @@ TBD
 
 | Requirement | Description |
 |:--|:--|
-| Capacity |  |
-| Availability |  |
+| Capacity | The hosted server can handle up to 1,000 requests. |
+| Availability | The APIS are hosted on Heroku  |
 | Performance |  |
-| Privacy |  |
-| Scalability |  |
-| Testability |  |
-| Security |  |
-
+| Privacy | Password encryption and APIs authentication |
+| Scalability | The hosting platform will handle scaling the application. |
+| Testability | Automated testing including Unit and integration tests. |
+| Security | The backend will be hosted on a secured server providing SSL. |
+| Quality | The input parameters shall have default values specified, to be used if the input data is missing or invalid. 
 ## Assumptions
 - The user is going to have a recent phone (Less than 3 years old)
-- The user is going to be in an area with good internet connection
+- The user is going to be in an area with a good internet connection
 - The user is going to use a recent browser (Less than 2 years old)
