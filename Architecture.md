@@ -20,6 +20,11 @@ The application is going to be a 3-layer application, SPA as the client, a serve
 
 ## Solution design
 
+### High-level Context view
+[[https://github.com/GoodEnoughApp/GoodEnoughApp/tree/develop/docs/architecture/system-view.png|alt=system-view]]
+
+### Container view
+
 ## Non-functional requirements
 ### Front-end
 
