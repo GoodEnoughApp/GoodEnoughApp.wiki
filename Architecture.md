@@ -59,7 +59,6 @@ The application is going to be a 3-layer application, SPA as the client, a serve
 | Capacity | 1 Dyno (512MB RAM), CockroachDB - 5GB storage with 250M requests/month |
 | Availability | The application will be built on NodeJS and hosted on Heroku. The application will work with CockroachDB for database connections. |
 | Privacy | Password encryption and APIs authentication |
-| Scalability | CPU-intensive task(s) will be handled by using Redis(caching). Each feature will have a separate module that can be taken apart from the main module and be used as a standalone microservice. |
 | Testability | Automated testing including Unit and Integration tests. |
 | Security | The backend will be hosted on a secured server providing SSL. |
 | Quality | Data validation will be provided and the expiration date shall have a default value based on category type, to be used if the input data is missing. 
