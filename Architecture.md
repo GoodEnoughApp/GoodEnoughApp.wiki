@@ -60,7 +60,7 @@ TBD
 | Scalability | The hosting platform will handle scaling the application. |
 | Testability | Automated testing including Unit and integration tests. |
 | Security | The backend will be hosted on a secured server providing SSL. |
-| Quality | The input parameters shall have default values specified, to be used if the input data is missing or invalid. 
+| Quality | The input parameters shall have default values specified, to be used if the input data is missing. 
 ## Assumptions
 - The user is going to have a recent phone (Less than 3 years old)
 - The user is going to be in an area with a good internet connection
