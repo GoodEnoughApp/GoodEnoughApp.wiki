@@ -22,7 +22,7 @@ The application is going to be a 3-layer application, SPA as the client, a serve
 #### Languages
 - JavaScript
 #### Tools
-- Expressjs
+- Express.js
 - Prettier 
 - Jest/Mocha
 - CockroachDB (PostgreSQL)
