@@ -58,7 +58,7 @@ TBD
 | Performance |  |
 | Privacy | Password encryption and APIs authentication |
 | Scalability |  |
-| Testability | Automated testing including Unit and integration tests. |
+| Testability | Automated testing including Unit and Integration tests. |
 | Security | The backend will be hosted on a secured server providing SSL. |
 | Quality | Data validation will be provided and the expiration date shall have a default value based on category type, to be used if the input data is missing. 
 ## Assumptions
