@@ -54,7 +54,7 @@ TBD
 | Requirement | Description |
 |:--|:--|
 | Capacity | The hosted server can handle up to 1,000 requests. |
-| Availability | The APIS are hosted on Heroku  |
+| Availability |  |
 | Performance |  |
 | Privacy | Password encryption and APIs authentication |
 | Scalability | The hosting platform will handle scaling the application. |
