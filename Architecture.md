@@ -15,7 +15,7 @@ The application is going to be a 3-layer application, SPA as the client, a serve
 - TSLint
 - Jest
 
-#### Infraestructure
+#### Infrastructure
 - Vercel 
 
 ## Solution design
