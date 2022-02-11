@@ -2,6 +2,3 @@
 
 
 ## Features
-
-
-## User stories
