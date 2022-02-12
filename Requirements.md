@@ -1,5 +1,7 @@
 ## Overview
-Our goal is to prevent food wastage with the help of an application that helps keep track of food item expiration dates and notify the user when it is about to expire. 
+Our goal is to prevent food wastage with the help of an application that helps keep track of food item expiration dates and notify the user when it is about to expire.
+
+Our target stakeholders are supermarket customers.
 
 The motivation behind creating this project: 
 - Reduce resource usage in food production by managing and tracking groceries 
