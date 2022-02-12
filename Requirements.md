@@ -1,5 +1,11 @@
 ## Overview
+Our goal is to prevent food wastage with the help of an application that helps keep track of food item expiration dates and notify the user when it is about to expire. 
 
+The motivation behind creating this project: 
+- Reduce resource usage in food production by managing and tracking groceries 
+- Reduce over purchasing food and save money
+- Our application is environmental friendly as it motivates the user to reduce food waste
+- Support society by encouraging the user to donate unwanted food before they expire
 
 ## Features 
 Priority from 1 - 5  
