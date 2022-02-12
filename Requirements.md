@@ -1,8 +1,8 @@
 ## Overview
 
 
-## Features - Priority (1 -5)
-1=highest, 5=lowest
+## Features 
+Priority from 1 to 5:  (1=highest, 5=lowest)
 
 - Enter a product detail manually (1)
 - Scan barcode (1)
