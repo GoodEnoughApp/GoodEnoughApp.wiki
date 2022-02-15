@@ -18,7 +18,7 @@ _(1=highest, 5=lowest)_
 | Enter a product detail manually | 1 |
 | Scan barcode | 1 |
 | Edit/delete a product or set as used | 1 |
-| Notify the user when a product is about to expire | 2 |
+| Notify the user when a product is about to expire | 1 |
 | Organize products into categories | 2 |
 | Add expired products to a shopping list  | 2 |
 | Estimate the expiration date based on the product category type | 3 |
