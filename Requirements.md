@@ -16,11 +16,11 @@ _(1=highest, 5=lowest)_
 | Feature | Priority |
 |:--|:--|
 | Enter a product detail manually | 1 |
-| Edit/delete a product or set as used | 1 |
-| Notify the user when a product is about to expire | 2 |
+| Edit/delete a item or set as used | 1 |
+| Notify the user when a item is about to expire | 2 |
 | Scan barcode | 2 |
 | Organize products into categories | 2 |
-| Add expired products to a shopping list  | 2 |
+| Add expired item to a shopping list  | 2 |
 | Estimate the expiration date based on the product category type | 3 |
 | Reminder notification to donate unwanted food before they expire | 3 |
 | Estimate money spent on unused expired items per month | 3 |
