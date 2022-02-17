@@ -30,6 +30,7 @@ _(1=highest, 5=lowest)_
 | Recognize product category based on the product name | 5 |
 | Using image processing to recognize the expiration date | 5 |
 
+
 ## User Stories 
 | Story ID | Story|
 |:--|:--|
