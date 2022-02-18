@@ -1,6 +1,6 @@
-# Project Status Update:   BIG BEN 
-## _Middle / End_ of Sprint N
-## Date:  2/20/2022
+# Project Status Update
+## _Middle of Sprint 1
+## Date:  2/18/2022
 ## Major Project Feature Summary:
 
 **Major Project Feature % completed to date**
@@ -12,7 +12,7 @@
 - Full CI/CD implementation to AWS 60%
 - Usability testing 0%
 
-## Current Project Status:   _GREEN / AMBER / RED_
+## Current Project Status:
 
 Having trouble getting the time module to work.  The API we were depending on is 
 not working as expected.   If we can solve that then we’ll be back on track
