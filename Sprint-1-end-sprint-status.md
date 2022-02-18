@@ -1,4 +1,4 @@
-[Sprint 1 end-sprint status](https://github.com/GoodEnoughApp/GoodEnoughApp/wiki/Status)# Project Status Update:   BIG BEN 
+# Project Status Update:   BIG BEN 
 ## _Middle / End_ of Sprint N
 ## Date:  2/20/2022
 ## Major Project Feature Summary:
