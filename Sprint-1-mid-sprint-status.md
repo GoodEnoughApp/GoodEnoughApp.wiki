@@ -1,6 +1,6 @@
 # Project Status Update
-## _Middle of Sprint 1
-## Date:  2/18/2022
+## Middle of Sprint 1
+## Date:  2/18/2022 - 02/23/2022
 ## Major Project Feature Summary:
 
 **Major Project Feature % completed to date**
