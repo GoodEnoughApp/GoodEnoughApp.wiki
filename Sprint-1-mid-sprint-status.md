@@ -5,21 +5,19 @@
 
 **Major Project Feature % completed to date**
 - Implementation of CI/CD pipeline Frontend 100%
-- Implementation of CI/CD pipeline Backend 100%
+- Implementation of CI/CD pipeline Backend 50%
 - Prepare API documentation for the first sprint 100%
 - Designing and creating Database for Sprint1 100%
 - Design user-interface for home page, Signup page, Sign in page activation code page, forget password (send temporary code). and change temporary 
   password page
 - Design user-interface for (showing/ set as used /adding/editing) a product details. 100%
-- SignIn Module 15%
+- SignIn Module %
 - SignUp Module 
-- Hosting backend 10%
+- Hosting backend 100%
 - Hosting Frontend  0%
 
 ## Current Project Status:
 
-Having trouble getting the time module to work.  The API we were depending on is 
-not working as expected.   If we can solve that then we’ll be back on track
 
 
 ## Team Status Summary:
@@ -33,7 +31,7 @@ We are making good progress as per task we had identified till mid sprint 1.  We
 ## Individual Team Member Status:
 _For each team member, describe what work was done in the past week, how it contributed to which feature, any learnings this past week, and what is your planned activities for the upcoming week_
 
-* **Jose**: Worked on  
+* **Jose**: Worked on 
      **Next week:** compete the  
 
 * **Farah**: Worked on 
