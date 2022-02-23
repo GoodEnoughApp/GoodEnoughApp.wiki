@@ -33,14 +33,17 @@ We are making good progress as per task we had identified till mid sprint 1.  We
 ## Individual Team Member Status:
 _For each team member, describe what work was done in the past week, how it contributed to which feature, any learnings this past week, and what is your planned activities for the upcoming week_
 
-* **Frank**: Worked on Building out the automated test pipeline, contributing to the CI/CD feature.  Becoming more familiar with some of the devops tooling. 
+* **Jose**: Worked on Building out the automated test pipeline, contributing to the CI/CD feature.  Becoming more familiar with some of the devops tooling. 
      **Next week:** compete the testing pipeline 
 
-
-* **Chai**: Worked on setting up the performance testing tool framework, contributing to the performance testing feature.  Learned how to install this tool on a server in AWS.
+* **Farah**: Worked on setting up the performance testing tool framework, contributing to the performance testing feature.  Learned how to install this tool on a server in AWS.
      **Next week:** be able to run one full performance test
 
+* **Siddharth**: Worked on setting up the performance testing tool framework, contributing to the performance testing feature.  Learned how to install this tool on a server in AWS.
+     **Next week:** be able to run one full performance test
 
+* **Kavish**: Worked on setting up the performance testing tool framework, contributing to the performance testing feature.  Learned how to install this tool on a server in AWS.
+     **Next week:** be able to run one full performance test
 
 ## Past week team activities:
 
@@ -49,16 +52,18 @@ Description of activities in past week and who was involved
 * Working group meeting 2/18/2022 All
 * Pair programming on Backend project structure Farah & Siddharth
 
-Start Date: 02/17/2022
-End Date: 03/03/2022
+Sprint 1 : Start Date: 02/17/2022 and End Date: 03/03/2022
 
 Todo meeting: 02/20/2022 at 3:00 PM
+
 Status Meeting: 02/22/2022 at 9:30 PM
 
 Mid Sprint Status update to professor: 02/23/2022
 
 * Next week Plan:- 
+
 Todo meeting: 02/24/2022 at 9:00 PM
+
 Status Meeting: 02/01/2022 at 9:30 PM
 
 Sprint 1 end Status update to professor: 03/03/2022
