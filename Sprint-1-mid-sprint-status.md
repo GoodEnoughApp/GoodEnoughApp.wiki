@@ -33,17 +33,17 @@ We are making good progress as per task we had identified till mid sprint 1.  We
 ## Individual Team Member Status:
 _For each team member, describe what work was done in the past week, how it contributed to which feature, any learnings this past week, and what is your planned activities for the upcoming week_
 
-* **Jose**: Worked on Building out the automated test pipeline, contributing to the CI/CD feature.  Becoming more familiar with some of the devops tooling. 
-     **Next week:** compete the testing pipeline 
+* **Jose**: Worked on  
+     **Next week:** compete the  
 
-* **Farah**: Worked on setting up the performance testing tool framework, contributing to the performance testing feature.  Learned how to install this tool on a server in AWS.
-     **Next week:** be able to run one full performance test
+* **Farah**: Worked on 
+     **Next week:** 
 
-* **Siddharth**: Worked on setting up the performance testing tool framework, contributing to the performance testing feature.  Learned how to install this tool on a server in AWS.
-     **Next week:** be able to run one full performance test
+* **Siddharth**: Worked on 
+     **Next week:** be able to 
 
-* **Kavish**: Worked on setting up the performance testing tool framework, contributing to the performance testing feature.  Learned how to install this tool on a server in AWS.
-     **Next week:** be able to run one full performance test
+* **Kavish**: Worked on 
+     **Next week:** be able to 
 
 ## Past week team activities:
 
