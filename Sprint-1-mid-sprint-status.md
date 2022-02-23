@@ -4,13 +4,17 @@
 ## Major Project Feature Summary:
 
 **Major Project Feature % completed to date**
-- Getting the time module 50%
-- Time reporting dashboard 40%
-- Prediction Module 15%
-- Performance testing 0%
-- Integration of authentication with platform 10%
-- Full CI/CD implementation to AWS 60%
-- Usability testing 0%
+- Implementation of CI/CD pipeline Frontend 100%
+- Implementation of CI/CD pipeline Backend 100%
+- Prepare API documentation for the first sprint 100%
+- Designing and creating Database for Sprint1 100%
+- Design user-interface for home page, Signup page, Sign in page activation code page, forget password (send temporary code). and change temporary 
+  password page
+- Design user-interface for (showing/ set as used /adding/editing) a product details. 100%
+- SignIn Module 15%
+- SignUp Module 
+- Hosting backend 10%
+- Hosting Frontend  0%
 
 ## Current Project Status:
 
@@ -19,19 +23,15 @@ not working as expected.   If we can solve that then we’ll be back on track
 
 
 ## Team Status Summary:
-We are making good progress in figuring out how to blah blah blah.  We are having 
-trouble deploying the app using the automated tool that we planned to use.    This 
-week Chai will be trying to resolve those issues. 
+We are making good progress as per task we had identified till mid sprint 1.  We were initially having difficulty defining project structure initially as it's learning curve in node.js. We were able to resolve those issues. 
 
 ## Team Goals for the upcoming week: 
 
-We want to resolve the technical issue with the deployment tool.  Other than that our 
-main goal is to finish the get the time feature.  
 
 
  
 ## Individual Team Member Status:
-_For each team member, describe what work was done in the past week, how it contributed to which feature, any learnings this past week, and what is your planned activities for th uepcoming week_
+_For each team member, describe what work was done in the past week, how it contributed to which feature, any learnings this past week, and what is your planned activities for the upcoming week_
 
 * **Frank**: Worked on Building out the automated test pipeline, contributing to the CI/CD feature.  Becoming more familiar with some of the devops tooling. 
      **Next week:** compete the testing pipeline 
@@ -46,20 +46,22 @@ _For each team member, describe what work was done in the past week, how it cont
 
 Description of activities in past week and who was involved
 
-* Working group meeting 2/14/2022 All, except Chai
-* Pair programming on the reporting dashboard API 2/12, 2/13 Frank & Chai
+* Working group meeting 2/18/2022 All
+* Pair programming on Backend project structure Farah & Siddharth
+
 Start Date: 02/17/2022
 End Date: 03/03/2022
 
-Q n A meeting: 02/20/2022 at 3PM
-Status Meeting: 02/22/2022 at 9:30PM
+Todo meeting: 02/20/2022 at 3:00 PM
+Status Meeting: 02/22/2022 at 9:30 PM
 
 Mid Sprint Status update to professor: 02/23/2022
 
-Q n A meeting: 02/27/2022 at 3PM
-Status Meeting: 02/01/2022 at 9:30PM
+* Next week Plan:- 
+Todo meeting: 02/24/2022 at 9:00 PM
+Status Meeting: 02/01/2022 at 9:30 PM
 
-Sprint 1 end Status update to professor: 03/02/2022
+Sprint 1 end Status update to professor: 03/03/2022
 
 ## Team Project Decisions:
 
