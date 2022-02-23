@@ -25,6 +25,21 @@ We are making good progress as per task we had identified till mid sprint 1.  We
 
 ## Team Goals for the upcoming week: 
 
+- Integrate the signup/ signin functionality to the frontend. 
+- Integrate the send activation code functionality to the frontend/ backend.
+- Implementation of CI/CD pipeline Backend 50%
+- Integrate forget password (send temporary code) functionality to the frontend.
+- Integrate change temporary password functionality to the frontend. 
+- Implement the sign out in the frontend. 
+- Design email template for verification code.
+- Implement the endpoint for sending code verification. 
+- Implement the endpoint for confirming the code verification.
+- Design email template for forgetting password (temporary password). 
+- Implement the endpoint for forgetting password (send temporary password email). 
+- Implement the endpoint for confirm temporary password. 
+- Implement the endpoint for the update password. 
+- Implement the endpoint for the (add /set as used /show details/edit/delete) a product in the backend.
+- Integrate the functionalities of (add /set as used /show details/edit/delete) a product in the frontend.
 
 
  
