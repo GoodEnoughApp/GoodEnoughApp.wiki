@@ -60,7 +60,7 @@ Status Meeting: 02/22/2022 at 9:30 PM
 
 Mid Sprint Status update to professor: 02/23/2022
 
-* Next week Plan:- 
+** Next week Plan:-**
 
 - Todo meeting: 02/24/2022 at 9:00 PM
 
