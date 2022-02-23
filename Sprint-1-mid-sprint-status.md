@@ -62,11 +62,11 @@ Mid Sprint Status update to professor: 02/23/2022
 
 * Next week Plan:- 
 
-Todo meeting: 02/24/2022 at 9:00 PM
+- Todo meeting: 02/24/2022 at 9:00 PM
 
-Status Meeting: 02/01/2022 at 9:30 PM
+- Status Meeting: 02/01/2022 at 9:30 PM
 
-Sprint 1 end Status update to professor: 03/03/2022
+- Sprint 1 end Status update to professor: 03/03/2022
 
 ## Team Project Decisions:
 
