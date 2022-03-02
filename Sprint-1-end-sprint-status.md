@@ -55,8 +55,9 @@ We are making progress as per the plan but some of the tasks need to be carried 
              confirming code verification, Implement the endpoint for forgetting password (send temporary password email), Implement the endpoint for 
              confirm temporary password and Implement the endpoint for the update password. 
 
-  **Next week:**  Implement the endpoint for sign out. Build the scheduler structure. Design email template for notification. Schedule a task every day 
-                  that sends an email to the user showing a list of the expired items. Writing unit test for the implemented feature.
+  **Next week:**  Build the scheduler structure. Design email template for notification. Schedule a task every day 
+                  that sends an email to the user showing a list of the expired items. Writing unit test for the implemented feature. Host the scheduler 
+                  on Heroku.
 
 * **Siddharth**: Worked on implement the endpoint for showing list of products. implement the endpoint for showing a 
                  product details
