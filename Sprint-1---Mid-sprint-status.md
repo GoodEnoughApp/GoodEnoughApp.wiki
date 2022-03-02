@@ -6,15 +6,20 @@
 **Major Project Feature % completed to date**
 - Implementation of CI/CD pipeline Frontend 100%
 - Implementation of CI/CD pipeline Backend 50%
-- Prepare API documentation for the first sprint 100%
-- Designing and creating Database for Sprint1 100%
-- Design user-interface for home page, Signup page, Sign in page activation code page, forget password (send temporary code). and change temporary 
-  password page
-- Design user-interface for (showing/ set as used /adding/editing) a product details. 100%
-- SignIn Module 100%
-- SignUp Module 100%
-- Hosting backend 100%
-- Hosting Frontend 100%
+- Enter a product detail manually 
+- Edit/delete a item or set as used
+- Notify the user when a item is about to expire
+- Scan barcode
+- Organize products into categories
+- Add expired item to a shopping list
+- Estimate the expiration date based on the product category type
+- Reminder notification to donate unwanted food before they expire
+- Estimate money spent on unused expired items per month
+- Suggest recipes with serving size before ingredients expire
+- Share the shopping list via email with a friend or a family member
+- Provide suggestions on how to properly store and freeze food to make it last longer based on category type
+- Recognize product category based on the product name
+- Using image processing to recognize the expiration date
 
 ## Current Project Status:
 
