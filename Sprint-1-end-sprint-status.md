@@ -27,55 +27,48 @@
 We have covered majority of the task finalized mid sprint 1.
 
 ## Team Status Summary:
-We are making good progress as per task we had identified till mid sprint 1.  We were initially having difficulty defining project structure as it's learning curve in node.js. We were able to resolve those issues gradually. 
+We are making progress as per the plan but some of the tasks need to be carried forward to sprint 2.
 
 ## Team Goals for the upcoming week: 
 
-- Integrate the signup/ signin functionality to the frontend. 
+- Integrate the features like signup/ signin, forget password (send temporary code), change temporary password functionality, sign out and also 
+  functionalities of (add /set as used /show details/edit/delete) a product . 
 - Integrate the send activation code functionality to the frontend/ backend.
-- Implementation of CI/CD pipeline Backend 50%
-- Integrate forget password (send temporary code) functionality to the frontend.
-- Integrate change temporary password functionality to the frontend. 
-- Implement the sign out in the frontend. 
-- Design email template for verification code.
+- Implementation of CI/CD pipeline for Dev  
 - Implement the endpoint for sending code verification. 
 - Implement the endpoint for confirming the code verification.
-- Design email template for forgetting password (temporary password). 
-- Implement the endpoint for forgetting password (send temporary password email). 
-- Implement the endpoint for confirm temporary password. 
-- Implement the endpoint for the update password. 
 - Implement the endpoint for the (add /set as used /show details/edit/delete) a product in the backend.
-- Integrate the functionalities of (add /set as used /show details/edit/delete) a product in the frontend.
+- Implement the endpoint for sign out. 
+- Scan an item barcode
+- To get notified when a product is about to expire.  
 
 
 ## Individual Team Member Status:
 
-* **Jose**: Worked on Implementation of CI/CD pipeline Frontend, prepared API documentation for the first sprint, Designing and creating Database for 
-            Sprint1, Design user-interface for home page, Signup page, Sign in page activation code page, forget password (send temporary code). and 
-            change temporary password page, Design user-interface for (showing/ set as used /adding/editing) a product details and Hosting Frontend.
+* **Jose**: Had to wait this week till the backend endpoint points complete in order to proceed with integration task.
     
-  **Next week:** complete the Integrate the signup/ signin functionality to the frontend, Integrate the send activation code functionality to the 
-                 frontend, integrate forget password (send temporary code) functionality to the frontend, Integrate change temporary password 
-                 functionality to the frontend, Implement the sign out in the frontend, Integrate the functionalities of (add /set as used /show 
-                 details/edit/delete) a product in the frontend. Writing unit test for the implemented feature.
+  **Next week:** complete the Integration of the features like signup/ signin, forget password (send temporary code), change temporary password 
+                 functionality, sign out and also functionalities of (add /set as used /show details/edit/delete) a product. Integrate the send 
+                 activation code functionality to the frontend/ backend. Read item barcode. Writing unit test for the implemented feature.
 
-* **Farah**: Worked on Creating the database and implementation of the endpoint for the sign-up. 
+* **Farah**: Design email template for verification code and forgetting password (temporary password), Implement the endpoint for sending and 
+             confirming code verification, Implement the endpoint for forgetting password (send temporary password email), Implement the endpoint for 
+             confirm temporary password and Implement the endpoint for the update password. 
 
-  **Next week:** Design email template for verification code and forgetting password (temporary password), Implement the endpoint for sending and 
-                 confirming code verification, Implement the endpoint for forgetting password (send temporary password email), Implement the endpoint for 
-                 confirm temporary password and Implement the endpoint for the update password. Writing unit test for the implemented feature.
+  **Next week:**  Implement the endpoint for sign out. Build the scheduler structure. Design email template for notification. Schedule a task every day 
+                  that sends an email to the user showing a list of the expired items. Writing unit test for the implemented feature.
 
-* **Siddharth**: Worked on Building project structure (Back-end) and Implement the endpoint for the Sign-in. 
+* **Siddharth**: Worked on implement the endpoint for showing list of products. implement the endpoint for showing a 
+                 product details
 
-  **Next week:** Be able to complete implementation of the endpoint for adding/ editing and deleting a product. implement the endpoint for showing a 
-                    product details, implement the endpoint for set a product as used, and implement the endpoint for showing list of products. Writing 
-                    unit test for the implemented feature.
+  **Next week:** Be able to complete implementation of the endpoint for adding/ editing and deleting a product. Implement the endpoint for set a product 
+                 as used. Writing unit test for the implemented feature.
 
 * **Kavish**: Worked on CI/CD pipeline for backend and Hosting backend. 
 
-  **Next week:** be able to complete the remaining CI/CD pipeline part.
+  **Next week:** Complete the remaining CI/CD pipeline for development.
 
-* **Viyeta**: Worked with team for scope discussion, created implementation plan for Sprint 1. Conducted task Plan meeting and Status meeting.
+* **Viyeta**: Progress Status, created implementation plan for Sprint 2. Conducted task Plan meeting and Status meeting.
 
   **Next week:** be able to work on test plan and next sprint plan.
 
