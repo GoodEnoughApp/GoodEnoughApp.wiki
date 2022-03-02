@@ -78,7 +78,7 @@ We are making progress as per the plan but some of the tasks need to be carried 
 Description of activities in past week and who was involved
 
 * Working group meeting 2/24/2022 All
-* Pair programming on Backend project structure Farah & Siddharth
+* Code review Farah & Siddharth
 * Todo meeting: 02/24/2022 at 3:00 PM
 * Status Meeting: 03/01/2022 at 9:30 PM
 * Sprint 1 End Status update to professor: 03/03/2022
