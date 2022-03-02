@@ -84,7 +84,6 @@ Description of activities in past week and who was involved
 
 * Working group meeting 2/18/2022 All
 * Pair programming on Backend project structure Farah & Siddharth
-* Sprint 1 : Start Date: 02/17/2022 and End Date: 03/03/2022
 * Todo meeting: 02/20/2022 at 3:00 PM
 * Status Meeting: 02/22/2022 at 9:30 PM
 * Mid Sprint Status update to professor: 02/24/2022
@@ -93,7 +92,7 @@ Description of activities in past week and who was involved
 
 - Todo meeting: 02/24/2022 at 9:00 PM
 
-- Status Meeting: 02/01/2022 at 9:30 PM
+- Status Meeting: 03/01/2022 at 9:30 PM
 
 - Sprint 1 end Status update to professor: 03/03/2022
 
