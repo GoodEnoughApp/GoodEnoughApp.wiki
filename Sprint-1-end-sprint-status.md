@@ -61,7 +61,8 @@ We are making progress as per the plan but some of the tasks need to be carried 
                   showing a list of the expired items. Writing unit test for the implemented feature. Host the scheduler on Heroku.
 
 * **Siddharth**: Worked on implement the endpoint for showing list of products. implement the endpoint for showing a product details. implement the 
-                 endpoint for adding and deleting product. implement the end point of showing list of items based on category name. Adding Item
+                 endpoint for adding and deleting product. implement the end point of showing list of items based on category name. Adding Item and set 
+                 Item.
 
   **Next week:** Be able to complete implementation of the endpoint for adding/ editing and deleting a product. Implement the endpoint for set a product 
                  as used. Implement endpoint to find item name/ delete item. Writing unit test for the implemented feature.
