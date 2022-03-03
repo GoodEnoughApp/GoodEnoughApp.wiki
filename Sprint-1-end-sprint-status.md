@@ -39,7 +39,7 @@ We are making progress as per the plan but some of the tasks need to be carried 
 - Implement the endpoint for sending code verification. 
 - Implement the endpoint for confirming the code verification.
 - Implement the endpoint for the (add /set as used /show details/edit/delete) a product in the backend.
-- Implement the endpoint for sign out. 
+- Organize product into categories 
 - Scan an item barcode
 - To get notified when a product is about to expire.  
 
