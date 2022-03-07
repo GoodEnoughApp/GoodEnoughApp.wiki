@@ -6,6 +6,6 @@ User Stories:
 > * US06: Organize product into categories
 > * US07: Edit/Delete/Mark a shopping list item 
 # Mid-Sprint Status
-* [Sprint 2: Mid-Sprint Status](https://github.com/GoodEnoughApp/GoodEnoughApp/wiki/Sprint-1---Mid-sprint-status)
+* [Sprint 2: Mid-Sprint Status](https://github.com/GoodEnoughApp/GoodEnoughApp/wiki/Sprint-2---Mid-Sprint-Status)
 # Sprint Status
 * [Sprint 2: End-Sprint Status](https://github.com/GoodEnoughApp/GoodEnoughApp/wiki/Sprint-1-end-sprint-status)
