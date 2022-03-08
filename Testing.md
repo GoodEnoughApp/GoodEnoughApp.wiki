@@ -11,19 +11,23 @@ Following testing type which will be performed on the system:
 - Regression Testing
 - Usability Testing 
 
-## US01 Web application can be accessed in laptop or mobile
+US01 Web application can be accessed in laptop or mobile
+> * Run the application to ensure application is loading correctly. 
 
-## US02 Sign-Up and Sign-In Page 
+US02 Sign-Up and Sign-In Page 
+Check that new user is successfully able to enter the site by creating new account.
+> * User enter the application URL.
+> * If new user, then they should be able to register new account successfully.
 
-## US03 Manage a product details manually (name and expiration date)
+US03 Manage a product details manually (name and expiration date)
 
-## US04 Scan a product barcode
+US04 Scan a product barcode
 
-## US05 Estimate the expiration date based on the product category type
+US05 Estimate the expiration date based on the product category type
 
-## US06 Organize product into categories
+US06 Organize product into categories
 
-## US07 Showing/Edit/Mark/Delete the shopping list items
+US07 Showing/Edit/Mark/Delete the shopping list items
 
 # Testing results
 N/A
