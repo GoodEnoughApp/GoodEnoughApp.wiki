@@ -82,19 +82,19 @@ We are making good progress as per task we had identified till mid sprint 1.  We
 
 Description of activities in past week and who was involved
 
-* Working group meeting 2/18/2022 All
-* Pair programming on Backend project structure Farah & Siddharth
-* Todo meeting: 02/20/2022 at 3:00 PM
-* Status Meeting: 02/22/2022 at 9:30 PM
-* Mid Sprint Status update to professor: 02/24/2022
+* Working group meeting 03/03/2022 All
+* Status Meeting: 03/08/2022 at 9:30 PM
+* Mid Sprint Status update to professor: 03/10/2022
 
 **Next week Plan:-**
 
-- Todo meeting: 02/24/2022 at 9:00 PM
+- Todo meeting: 03/10/2022 at 8:30 PM
 
-- Status Meeting: 03/01/2022 at 9:30 PM
+- Status Meeting: 03/15/2022 at 9:30 PM
 
-- Sprint 1 end Status update to professor: 03/03/2022
+- Presentation Preparation Meeting: 03/17/2022
+
+- Sprint 2 end Status and presentation : 03/23/2022
 
 ## Team Project Decisions:
 
