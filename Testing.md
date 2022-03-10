@@ -13,13 +13,18 @@ Following testing type which will be performed on the system:
 
 US01 Web application can be accessed in laptop or mobile
 > * Run the application to ensure application is loading correctly. 
+> * Check the pages load quickly when the application is used.
 
 US02 Sign-Up and Sign-In Page 
 Check that new user is successfully able to enter the site by creating new account.
 > * User enter the application URL.
 > * If new user, then they should be able to register new account successfully.
+> * Check if the verification code is received.
+> * Check if user can successfully signin
 
 US03 Manage a product details manually (name and expiration date)
+Check that user is able to enter and manage product details successfully.
+
 
 US04 Scan a product barcode
 
