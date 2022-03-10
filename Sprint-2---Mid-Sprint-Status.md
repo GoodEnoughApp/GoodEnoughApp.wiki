@@ -5,11 +5,11 @@
 
 **Major Project Feature % completed to date**
 - Implementation of CI/CD pipeline Frontend 100%
-- Implementation of CI/CD pipeline Backend 50%
+- Implementation of CI/CD pipeline Backend 100%
 - Enter a product detail manually 
 - Edit/delete a item or set as used
 - Notify the user when a item is about to expire
-- Scan barcode
+- Scan barcode 
 - Organize products into categories
 - Add expired item to a shopping list
 - Estimate the expiration date based on the product category type
@@ -23,60 +23,55 @@
 
 ## Current Project Status:
 
-We have covered majority of the task finalized mid sprint 1.
+We have covered implementation of the endpoint like find, edit and delete items, Read Item barcode, Designing template for notification, designing user interface for shopping list and establishing CI/CD pipeline for Dev Environment.
 
 ## Team Status Summary:
-We are making good progress as per task we had identified till mid sprint 1.  We were initially having difficulty defining project structure as it's learning curve in node.js. We were able to resolve those issues gradually. 
+Team is now focused on Building and implementation of scheduler, Design and implementation of the endpoint for Showing/Edit/Mark/Delete the shopping list items and then integration and testing of the developed endpoints. 
 
 ## Team Goals for the upcoming week: 
 
 - Integrate the signup/ signin functionality to the frontend. 
 - Integrate the send activation code functionality to the frontend/ backend.
-- Implementation of CI/CD pipeline Backend 50%
 - Integrate forget password (send temporary code) functionality to the frontend.
 - Integrate change temporary password functionality to the frontend. 
 - Implement the sign out in the frontend. 
-- Design email template for verification code.
-- Implement the endpoint for sending code verification. 
-- Implement the endpoint for confirming the code verification.
-- Design email template for forgetting password (temporary password). 
-- Implement the endpoint for forgetting password (send temporary password email). 
-- Implement the endpoint for confirm temporary password. 
-- Implement the endpoint for the update password. 
 - Implement the endpoint for the (add /set as used /show details/edit/delete) a product in the backend.
-- Integrate the functionalities of (add /set as used /show details/edit/delete) a product in the frontend.
-
+- Integrate the functionalities of (add /set as used /show details/edit/delete) a product.
+- Build the scheduler structure.
+- Connect and reading from db.
+- Schedule a task every day that sends an email to the user showing a list of the expired items.
+- Hosting of scheduler.
+- Implement the endpoint for Showing/Edit/Mark/Delete the shopping list items
+- Integrate the functionality of showing the shopping list items and (edit/delete/mark) a shopping list item
 
 ## Individual Team Member Status:
 
-* **Jose**: Worked on Implementation of CI/CD pipeline Frontend, prepared API documentation for the first sprint, Designing and creating Database for 
-            Sprint1, Design user-interface for home page, Signup page, Sign in page activation code page, forget password (send temporary code). and 
-            change temporary password page, Design user-interface for (showing/ set as used /adding/editing) a product details and Hosting Frontend.
+* **Jose**: Worked on Designing user interface for shopping list, scan barcode feature and unit test.
     
-  **Next week:** complete the Integrate the signup/ signin functionality to the frontend, Integrate the send activation code functionality to the 
+  **Next week:** Complete the Integrate the signup/ signin functionality to the frontend, Integrate the send activation code functionality to the 
                  frontend, integrate forget password (send temporary code) functionality to the frontend, Integrate change temporary password 
                  functionality to the frontend, Implement the sign out in the frontend, Integrate the functionalities of (add /set as used /show 
-                 details/edit/delete) a product in the frontend. Writing unit test for the implemented feature.
+                 details/edit/delete) a product in the frontend, Integrate the functionality of showing the shopping list items and (edit/delete/mark) a 
+                 shopping list item and Writing unit test for the implemented feature.
 
-* **Farah**: Worked on Creating the database and implementation of the endpoint for the sign-up. 
+* **Farah**: Worked on Designing template for notification, Scheduler implementation, Schedule a task every day that sends an email to the user showing a 
+             list of the expired items, 
 
-  **Next week:** Design email template for verification code and forgetting password (temporary password), Implement the endpoint for sending and 
-                 confirming code verification, Implement the endpoint for forgetting password (send temporary password email), Implement the endpoint for 
-                 confirm temporary password and Implement the endpoint for the update password. Writing unit test for the implemented feature.
+  **Next week:** . Continue working on Building the scheduler structure, Hosting of scheduler and Writing unit test for the implemented feature.
 
-* **Siddharth**: Worked on Building project structure (Back-end) and Implement the endpoint for the Sign-in. 
+* **Siddharth**: Worked on the implementation of to find/ delete and edit the item.
 
-  **Next week:** Be able to complete implementation of the endpoint for adding/ editing and deleting a product. implement the endpoint for showing a 
-                    product details, implement the endpoint for set a product as used, and implement the endpoint for showing list of products. Writing 
-                    unit test for the implemented feature.
+  **Next week:** Work on the implementation of endpoint for Showing/Edit/Mark/Delete the shopping list items and  Writing unit test for the implemented 
+                 feature.
 
-* **Kavish**: Worked on CI/CD pipeline for backend and Hosting backend. 
+* **Kavish**: Worked on CI/CD pipeline for Dev Environment. 
 
-  **Next week:** be able to complete the remaining CI/CD pipeline part.
+  **Next week:** He will be working on testing the endpoints.
 
-* **Viyeta**: Worked with team for scope discussion, created implementation plan for Sprint 1. Conducted task Plan meeting and Status meeting.
+* **Viyeta**: Worked with team for scope discussion, created implementation plan for Sprint2. Created project status report and test cases. Conducted 
+              task Plan meeting and Status meeting.
 
-  **Next week:** be able to work on test plan and next sprint plan.
+  **Next week:** Working on enhancing test plan, preparing presentation with team, testing the end points and next sprint plan.
 
 ## Past week team activities:
 
