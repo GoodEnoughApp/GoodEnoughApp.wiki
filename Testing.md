@@ -36,5 +36,15 @@ US06 Organize product into categories
 
 US07 Showing/Edit/Mark/Delete the shopping list items
 
+## Performance Testing
+> * Check if the page load time is within the acceptable range.
+> * Check if the page loads on slow connections.
+> * Check the response time for any action under light, normal, moderate, and heavy load conditions.
+> * Check the performance of database stored procedures and triggers.
+> * Check for load testing of the application.
+> * Check for Stress testing of the application.
+> * Check CPU and memory usage under peak load conditions.
+
+
 # Testing results
 N/A
