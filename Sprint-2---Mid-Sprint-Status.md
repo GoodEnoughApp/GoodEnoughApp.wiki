@@ -58,7 +58,7 @@ Team is now focused on Building and implementation of scheduler, Design and impl
 
 * **Jose**: Worked on Designing user interface for shopping list, scan barcode feature and unit test.
     
-  **Next week:** Complete the Integrate the signup/ signin functionality to the frontend, Integrate the send activation code functionality to the 
+  **Next week:** Integrate the signup/ signin functionality to the frontend, Integrate the send activation code functionality to the 
                  frontend, integrate forget password (send temporary code) functionality to the frontend, Integrate change temporary password 
                  functionality to the frontend, Implement the sign out in the frontend, Integrate the functionalities of (add /set as used /show 
                  details/edit/delete) a product in the frontend, Integrate the functionality of showing the shopping list items and (edit/delete/mark) a 
