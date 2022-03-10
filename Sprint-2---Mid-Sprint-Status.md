@@ -35,7 +35,6 @@ Team is now focused on Building and implementation of scheduler, Design and impl
 - Integrate forget password (send temporary code) functionality to the frontend.
 - Integrate change temporary password functionality to the frontend. 
 - Implement the sign out in the frontend. 
-- Implement the endpoint for the (add /set as used /show details/edit/delete) a product in the backend.
 - Integrate the functionalities of (add /set as used /show details/edit/delete) a product.
 - Build the scheduler structure.
 - Connect and reading from db.
