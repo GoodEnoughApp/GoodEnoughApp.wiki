@@ -3,23 +3,34 @@
 ## Date:  03/03/2022 - 03/09/2022
 ## Major Project Feature Summary:
 
+| Status | Symbol |
+|:--|:--|
+| Completed | ✅ |
+| In Progress | 🔶 |
+| Pending | ⛔️ |
+
+
 **Major Project Feature % completed to date**
-- Implementation of CI/CD pipeline Frontend 100%
-- Implementation of CI/CD pipeline Backend 100%
-- Enter a product detail manually 
-- Edit/delete a item or set as used
-- Notify the user when a item is about to expire
-- Scan barcode 
-- Organize products into categories
-- Add expired item to a shopping list
-- Estimate the expiration date based on the product category type
-- Reminder notification to donate unwanted food before they expire
-- Estimate money spent on unused expired items per month
-- Suggest recipes with serving size before ingredients expire
-- Share the shopping list via email with a friend or a family member
-- Provide suggestions on how to properly store and freeze food to make it last longer based on category type
-- Recognize product category based on the product name
-- Using image processing to recognize the expiration date
+
+| Feature | Status |
+|:--|:--|
+| Implementation of CI/CD pipeline Frontend | ✅ |
+| Implementation of CI/CD pipeline Backend | ✅ |
+| Sign Up / Sign In | 🔶 |
+| Enter a product detail manually  | 🔶 |
+| Edit/delete a item or set as used | 🔶 |
+| Notify the user when a item is about to expire | 🔶  |
+| Scan barcode  | 🔶  |
+| Organize products into categories | 🔶  |
+| Add expired item to a shopping list | 🔶  |
+| Estimate the expiration date based on the product category type | ⛔️ |
+| Reminder notification to donate unwanted food before they expire | ⛔️ |
+| Estimate money spent on unused expired items per month | ⛔️ |
+| Suggest recipes with serving size before ingredients expire | ⛔️ |
+| Share the shopping list via email with a friend or a family member | ⛔️ |
+| Provide suggestions on how to properly store and freeze food to make it last longer based on category type | ⛔️ |
+| Recognize product category based on the product name | ⛔️ |
+| Using image processing to recognize the expiration date | ⛔️ |
 
 ## Current Project Status:
 
