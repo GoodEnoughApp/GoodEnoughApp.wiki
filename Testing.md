@@ -11,6 +11,8 @@ Following testing type which will be performed on the system:
 - Regression Testing
 - Usability Testing 
 
+## Feature Testing
+
 US01 Web application can be accessed in laptop or mobile
 > * Run the application to ensure application is loading correctly. 
 > * Check the pages load quickly when the application is used.
