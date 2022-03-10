@@ -56,7 +56,7 @@ Team is now focused on Building and implementation of scheduler, Design and impl
 * **Farah**: Worked on Refactoring, Designing a template for notification, Scheduler implementation, Schedule a task every day that sends an email to the user showing a 
              list of the expired items.
 
-  **Next week:** . Continue working on Building the scheduler, Hosting of scheduler and Writing unit test for the implemented feature.
+  **Next week:** Continue working on Building the scheduler, Hosting of scheduler and Writing unit test for the implemented feature.
 
 * **Siddharth**: Worked on the implementation of to find/ delete and edit the item.
 
