@@ -12,7 +12,7 @@
 
 **Major Project Feature % completed to date**
 
-| Feature | Status | % completed |
+| Feature | Status | 
 |:--|:--|
 | Implementation of CI/CD pipeline Frontend | ✅ |
 | Implementation of CI/CD pipeline Backend | ✅ |
