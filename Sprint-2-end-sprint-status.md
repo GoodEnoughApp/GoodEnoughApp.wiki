@@ -3,7 +3,7 @@
 ## Date:  03/03/2022 - 03/21/2022
 ## Major Project Feature Summary:
 
-| Status | Symbol |
+| Status | Symbol | 
 |:--|:--|
 | Completed | ✅ |
 | In Progress | 🔶 |
@@ -14,8 +14,8 @@
 
 | Feature | Status | % completed |
 |:--|:--|
-| Implementation of CI/CD pipeline Frontend | ✅ | 100% |
-| Implementation of CI/CD pipeline Backend | ✅ | 100% |
+| Implementation of CI/CD pipeline Frontend | ✅ |
+| Implementation of CI/CD pipeline Backend | ✅ |
 | Sign Up / Sign In | 🔶 |
 | Enter a product detail manually  | 🔶 |
 | Edit/delete a item or set as used | 🔶 |
