@@ -9,4 +9,4 @@ User Stories:
 # Mid-Sprint Status
 * [Sprint 2: Mid-Sprint Status](https://github.com/GoodEnoughApp/GoodEnoughApp/wiki/Sprint-2---Mid-Sprint-Status)
 # Sprint Status
-* [Sprint 2: End-Sprint Status](https://github.com/GoodEnoughApp/GoodEnoughApp/wiki/Sprint-1-end-sprint-status)
+* [Sprint 2: End-Sprint Status](https://github.com/GoodEnoughApp/GoodEnoughApp/wiki/Sprint-2-end-sprint-status)
