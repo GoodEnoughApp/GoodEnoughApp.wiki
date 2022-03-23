@@ -12,25 +12,25 @@
 
 **Major Project Feature % completed to date**
 
-| Feature | Status | 
-|:--|:--|
-| Implementation of CI/CD pipeline Frontend | ✅ |
-| Implementation of CI/CD pipeline Backend | ✅ |
-| Sign Up / Sign In | 🔶 |
-| Enter a product detail manually  | 🔶 |
-| Edit/delete a item or set as used | 🔶 |
-| Notify the user when a item is about to expire | 🔶  |
-| Scan barcode  | 🔶  |
-| Organize products into categories | 🔶  |
-| Add expired item to a shopping list | 🔶  |
-| Estimate the expiration date based on the product category type | ⛔️ |
-| Reminder notification to donate unwanted food before they expire | ⛔️ |
-| Estimate money spent on unused expired items per month | ⛔️ |
-| Suggest recipes with serving size before ingredients expire | ⛔️ |
-| Share the shopping list via email with a friend or a family member | ⛔️ |
-| Provide suggestions on how to properly store and freeze food to make it last longer based on category type | ⛔️ |
-| Recognize product category based on the product name | ⛔️ |
-| Using image processing to recognize the expiration date | ⛔️ |
+| Feature | Status | Completion Percentage |
+|:--|:--|:-- |
+| Implementation of CI/CD pipeline Frontend | ✅ | 100%  |
+| Implementation of CI/CD pipeline Backend | ✅ | 100% |
+| Sign Up / Sign In | 🔶 | 50% |
+| Enter a product detail manually  | 🔶 | 50% |
+| Edit/delete a item or set as used | 🔶 |   50% |
+| Notify the user when a item is about to expire | 🔶 | 50% |
+| Scan barcode  | 🔶 | 50% |
+| Organize products into categories | 🔶 | 50% |
+| Add expired item to a shopping list | 🔶 | 50% |
+| Estimate the expiration date based on the product category type | ⛔️ | 0% |
+| Reminder notification to donate unwanted food before they expire | ⛔️ | 0% |
+| Estimate money spent on unused expired items per month | ⛔️ | 0% |
+| Suggest recipes with serving size before ingredients expire | ⛔️ | 0% |
+| Share the shopping list via email with a friend or a family member | ⛔️ | 0% |
+| Provide suggestions on how to properly store and freeze food to make it last longer based on category type | ⛔️ | 0% |
+| Recognize product category based on the product name | ⛔️ | 0% |
+| Using image processing to recognize the expiration date | ⛔️ | 0% |
 
 ## Current Project Status:
 
