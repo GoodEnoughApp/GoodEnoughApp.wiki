@@ -24,7 +24,7 @@
 | Estimate the expiration date based on the product category type | ✅ | 100% |
 | Share the shopping list via email with a friend or a family member | ✅ | 100% |
 | Update a product detail manually  | 🔶 | 50% |
-| Reminder notification to donate unwanted food before they expire | 🔶 | 0% |
+| Reminder notification to donate unwanted food before they expire | 🔶 | 20% |
 | Estimate money spent on unused expired items per month | ⛔️ | 0% |
 | Provide suggestions on how to properly store and freeze food to make it last longer based on category type | ⛔️ | 0% |
 | Support the access for the application in offline mode | ⛔️ | 0% |
