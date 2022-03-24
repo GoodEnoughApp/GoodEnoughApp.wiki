@@ -7,5 +7,5 @@ User Stories:
 > * US12: Share the shopping list with a family member 
 # Mid-Sprint Status
 * [Sprint 2: Mid-Sprint Status](https://github.com/GoodEnoughApp/GoodEnoughApp/wiki/Sprint-2---Mid-Sprint-Status)
-# Sprint Status
+# End Sprint Status
 * [Sprint 2: End-Sprint Status](https://github.com/GoodEnoughApp/GoodEnoughApp/wiki/Sprint-2-end-sprint-status)
