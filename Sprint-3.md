@@ -1,10 +1,7 @@
 # Sprint Plan
 User Stories:
-> * US03: Manage product details manually
-> * US04: Scan a product barcode
-> * US05: Notify when a product is about to expire
-> * US07: Edit/Delete/Mark a shopping list item 
-> * US12: Share the shopping list with a family member 
+> * US10: Get a notification to donate food
+> * US16: Support the application offline
 # Mid-Sprint Status
 * [Sprint 3: Mid-Sprint Status](https://github.com/GoodEnoughApp/GoodEnoughApp/wiki/Sprint-2---Mid-Sprint-Status)
 # End Sprint Status
