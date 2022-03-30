@@ -25,69 +25,62 @@
 | Share the shopping list via email with a friend or a family member | ✅ | 100% |
 | Update a product detail manually  | 🔶 | 50% |
 | Reminder notification to donate unwanted food before they expire | 🔶 | 20% |
-| Estimate money spent on unused expired items per month | ⛔️ | 0% |
+| Estimate money spent on unused expired items per month | 🔶 | 30% |
 | Provide suggestions on how to properly store and freeze food to make it last longer based on category type | ⛔️ | 0% |
 | Support the access for the application in offline mode | ⛔️ | 0% |
 
 
 ## Current Project Status:
 
-We have covered the implementation of the endpoint like scanning a product barcode, Manage product details manually, Notifying when a product is about to expire, Edit/Delete/Mark a shopping list item, and Sharing the shopping list with a family member.
+Responsive design is in progress, Update product endpoint, and get date endpoint.
 
 ## Team Status Summary:
-The team is now focused on the Implementation of the endpoint to have an estimation of the money spent on expired products, get an update to donate food so that to support society by donating unwanted food before they expire, Support the access for the application in offline mode, Responsive design of the application and then integration and testing of the developed endpoints. 
+The team will continue with the implementation of the Responsive design, developing the expense report feature, writing unit tests, and monitoring the CI/CD pipeline. Also, resolving any issues identified in the application.
 
 ## Team Goals for the upcoming week: 
 
 - Implementation of the endpoint to have an estimation of the money spent on expired products. 
 - get an update to donate food so that to support society by donating unwanted food before they expire.
-- Support the access for the application in offline mode.
-- Responsive design of the application
-- Integration of the developed endpoint.
+
 
 ## Individual Team Member Status:
 
-* **Jose**: Worked on integration of Sign up and Sign in, Send activation code functionality, forget password functionality, Showing the list of 
-            products, add /set as used /show details/edit/delete) a product,  grouping of expiration date, Read item barcode and designing of the 
-            shopping list.
+* **Jose**: Worked on Responsive design Sign In, Sign Up, and Forget password
     
-  **Next week:** Implementation of update product information, editing the database, donate food notification, Support the access for the application in 
-                 offline mode, add icons for categories, and responsive design of the application.
+  **Next week:** Continue with the responsive design of the application, expense report and offline mode application feature.
 
-* **Farah**: Worked on Refactoring, Designing a template for notification, Scheduler implementation, Schedule a task every day that sends an email to the 
-             user showing a list of the expired items and Hosting of scheduler.
+* **Farah**: Worked on report API.
 
-  **Next week:** Sanity check for the data type, implement get item by date, create db for dev and Writing unit test for the implemented feature.
+  **Next week:** work on building the separated db for testing, sanity test, fixing bugs, updating the requirements page, and Writing unit test for the 
+                 implemented feature.
 
-* **Siddharth**: Worked on the implementation of find, delete and edit the item, and Showing/Edit/Mark/Delete the shopping list items
+* **Siddharth**: Worked on the implementation of update of product detail endpoint.
 
-  **Next week:** Work on the implementation of edit product endpoint and Writing unit test for the implemented feature.
+  **Next week:**  Writing unit test for the implemented feature.
 
-* **Kavish**: Testing Features. 
+* **Kavish**: worked on maintaining the ci/cd staging and production pipeline for backend main and dev branch. 
 
-  **Next week:** He will continue working on testing the endpoints.
+  **Next week:** continue monitoring the pipelines and help testing team for manual testing.
 
-* **Viyeta**: Worked with team for scope discussion, created implementation plan for Sprint3. Created project status report and test cases. Conducted 
-              task Plan meeting and Status meeting, preparing presentation with team.
+* **Viyeta**: Worked on the plan for Sprint3. Created project status reports. Conducted Status meetings with the team.
 
-  **Next week:** Working on enhancing test plan, testing the end points and next sprint plan.
+  **Next week:** Working on enhancing test plan and trail of usability testing of the system.
 
 ## Past week team activities:
 
 Description of activities in past week and who was involved
 
-* Working group meeting 03/03/2022 All
-* Demo Preparation meeting 03/20/2022
-* Status Meeting: 03/22/2022 at 9:30 PM
-* Mid Sprint Status update to professor: 03/24/2022
+* Working group meeting 03/24/2022 All
+* Status Meeting: 03/29/2022 at 9:30 PM
+* Mid Sprint Status update to professor: 03/31/2022
 
 **Next week Plan:-**
 
-- Todo meeting: 03/25/2022 at 8:30 PM
+- Todo meeting: 03/31/2022 at 8:30 PM
 
-- Status Meeting: 03/29/2022 at 9:30 PM
+- Status Meeting: 04/05/2022 at 9:30 PM
 
-- Sprint 3 Start Status: 03/07/2022
+- Sprint 3 Start Status: 04/07/2022
 
 ## Team Project Decisions:
 We have removed the user stories estimate the expiration date based on the product category type, recipes suggestions with serving size for the products, suggestions on how to properly store and freeze food, system to recognize the expiration date using image processing and system to recognize product category based on the product name.
