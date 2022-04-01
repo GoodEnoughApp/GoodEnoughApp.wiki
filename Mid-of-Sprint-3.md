@@ -1,5 +1,5 @@
 # Project Status Update
-## End of Sprint 2
+## Mid of Sprint 3
 ## Date:  03/25/2022 - 03/31/2022
 ## Major Project Feature Summary:
 
