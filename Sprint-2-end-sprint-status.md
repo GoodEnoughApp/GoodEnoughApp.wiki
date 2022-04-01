@@ -51,13 +51,13 @@ The team is now focused on the Implementation of the endpoint to have an estimat
             products, add /set as used /show details/edit/delete) a product,  grouping of expiration date, Read item barcode and designing of the 
             shopping list.
     
-  **Next week:** Implementation of update product information, editing the database, donate food notification, Support the access for the application in 
+  **Next week:** Implementation of update product information, donate food notification, Support the access for the application in 
                  offline mode, add icons for categories, and responsive design of the application.
 
 * **Farah**: Worked on Refactoring, Designing a template for notification, Scheduler implementation, Schedule a task every day that sends an email to the 
              user showing a list of the expired items and Hosting of scheduler.
 
-  **Next week:** Sanity check for the data type, implement get item by date, create db for dev and Writing unit test for the implemented feature.
+  **Next week:** Sanity check for the data type, implement get item by date, create db for dev, editing the database, and Writing unit test for the implemented feature.
 
 * **Siddharth**: Worked on the implementation of find, delete and edit the item, and Showing/Edit/Mark/Delete the shopping list items
 
