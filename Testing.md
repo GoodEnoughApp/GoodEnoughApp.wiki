@@ -20,17 +20,21 @@ US01 Web application can be accessed in laptop or mobile
 US02 Sign-Up and Sign-In Page 
 
 Check that new user is successfully able to enter the site by creating new account.
-> * User enter the application URL.
+> * User enters the application URL.
 > * If new user, then they should be able to register new account successfully.
 > * Check if the verification code is received.
-> * Check if user can successfully signin
+> * Check if the user can successfully signin
 
-US03 Manage a product details manually (name and expiration date)
+US03 Manage product details manually (name and expiration date)
 
 Check that user is able to enter and manage product details successfully.
-
+> * Check if the product details are available in the USPC database
+> * Fetch the details from the database if the product is available, the user enters the product details (expiration date, unit price, and quantity) manually
+> * The user enters the product details (name, alias, description, brand, manufacturer, category, expiration date, unit price, and quantity) manually for products that are not available in the USPC database
+> * Check if the user entered product is stored successfully
 
 US04 Scan a product barcode
+
 
 US05 Estimate the expiration date based on the product category type
 
