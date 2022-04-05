@@ -2,9 +2,9 @@
 The scope of this test plan is to make sure that all the requirements are met and developed. Both scheduled and unscheduled test plan changes will be done mentioned in this document. These test plans should be able to show all the system functionality and features defined in the requirements. 
 
 # Testing Plans
-The test activities will be performed by using requirements and design specification. 
+The test activities will be performed by using requirements and design specifications. 
 
-Following testing type which will be performed on the system:
+The following testing type will be performed on the system:
 - Feature Testing
 - Unit Testing
 - Performance Testing
@@ -13,17 +13,17 @@ Following testing type which will be performed on the system:
 
 ## Feature Testing
 
-US01 Web application can be accessed in laptop or mobile
-> * Run the application to ensure application is loading correctly. 
+US01 Web application can be accessed on mobile or computer
+> * Run the application to ensure the application is loading correctly. 
 > * Check the pages load quickly when the application is used.
 
 US02 Sign-Up and Sign-In Page 
 
-Check that new user is successfully able to enter the site by creating new account.
+Check that the new user is successfully able to enter the site by creating a new account.
 > * User enters the application URL.
-> * If new user, then they should be able to register new account successfully.
+> * If new user, then they should be able to register a new account successfully.
 > * Check if the verification code is received.
-> * Check if the user can successfully signin
+> * Check if the user can successfully sign in
 
 US03 Manage product details manually (name and expiration date)
 
@@ -35,12 +35,25 @@ Check that user is able to enter and manage product details successfully.
 
 US04 Scan a product barcode
 
-
-US05 Estimate the expiration date based on the product category type
-
-US06 Organize product into categories
+Check that the user is able to scan the barcode using a mobile or computer camera.
+> * Run the application and give permission to access the device's camera
+> * The camera will scan the barcode and detect the product article number
+> * The application will find the details in the USPC database using the product article number that was scanned
+> * If the product exists, the database will return the relevant information, else the user will manually enter the details
 
 US07 Showing/Edit/Mark/Delete the shopping list items
+
+Check that the user is able to edit, view, select, and delete the shopping list items
+> * Once the product is expired, it will be automatically moved to the shopping list section
+> * The user can manually add or move products to the shopping list
+> * The user can delete products that are no longer required from the shopping list
+> * The user can mark the products that they have shopped from the shopping list
+> * Check if the products get updated as user commands successfully
+
+US09 Estimation of the money spent on expired products 
+
+Check that the user is able to view the amount of money spent on unused or expired products
+
 
 ## Performance Testing
 > * Check if the page load time is within the acceptable range.
@@ -51,6 +64,6 @@ US07 Showing/Edit/Mark/Delete the shopping list items
 > * Check for Stress testing of the application.
 > * Check CPU and memory usage under peak load conditions.
 
-
 # Testing results
-N/A
+### Accessibility Test using Tota11y
+Performed accessibility test using Tota11y and found issues with color contrast, screen reader wand, and login page headings.
