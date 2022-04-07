@@ -18,69 +18,69 @@
 | Implementation of CI/CD pipeline Backend | ✅ | 100% |
 | Sign Up / Sign In | ✅ | 100% |
 | Edit/delete a item or set as used | ✅ | 100% |
-| Notify the user when a item is about to expire | ✅ | 100% |
+| Notify the user when an item is about to expire | ✅ | 100% |
 | Scan barcode  | ✅ | 100% |
 | Add expired item to a shopping list | ✅ | 100% |
 | Estimate the expiration date based on the product category type | ✅ | 100% |
 | Share the shopping list via email with a friend or a family member | ✅ | 100% |
+| Reminder notification to donate unwanted food before they expire | ✅ | 100% |
 | Update a product detail manually  | 🔶 | 50% |
-| Reminder notification to donate unwanted food before they expire | 🔶 | 20% |
 | Estimate money spent on unused expired items per month | 🔶 | 30% |
-| Provide suggestions on how to properly store and freeze food to make it last longer based on category type | ⛔️ | 0% |
 | Support the access for the application in offline mode | ⛔️ | 0% |
 
 
 ## Current Project Status:
 
-Responsive design is in progress, Update product endpoint, and get the date endpoint.
+The Update product endpoint, Creation of the database for dev, Removing the foreign key from a database, and getting the date endpoint are completed. 
 
 ## Team Status Summary:
-The team will continue with the implementation of the Responsive design, developing the expense report feature, writing unit tests, and monitoring the CI/CD pipeline. Also, resolving any issues identified in the application.
+The team will continue with the implementation of the Responsive design, updating product manually, developing the expense report feature, writing unit tests, Supporting the access for the application in offline mode, and monitoring the CI/CD pipeline. Also, resolving any issues identified in the application.
 
 ## Team Goals for the upcoming week: 
 
-- Implementation of the endpoint to have an estimation of the money spent on expired products. 
-- get an update to donate food so that to support society by donating unwanted food before they expire.
-
+- Report of the money spent on expired products. 
+- Implementation on responsive design.
+- Supporting the access for the application in offline mode
+- updating product manually
 
 ## Individual Team Member Status:
 
-* **Jose**: Worked on Responsive design Sign In, Sign Up, and Forget password
+* **Jose**: Worked on Responsive design, made fixes for the issues.
     
-  **Next week:** Continue with the responsive design of the application, expense report and offline mode application feature.
+  **Next week:** Continue with the responsive design of the application, expense report, Implementing Facebook and Gmail direct login, and offline mode application feature.
 
-* **Farah**: Worked on 
+* **Farah**: Worked on creation of database, Removing the foreign key from a database, and getting the date endpoint
 
-  **Next week:** work on building the separated db for testing, sanity test, fixing bugs, updating the requirements page, and Writing unit test for the 
-                 implemented feature.
+  **Next week:** Writing unit test for the implemented feature, sanity check, and fixing bugs.
 
-* **Siddharth**: Worked on the implementation of update of product detail endpoint.
+* **Siddharth**: Worked on editing product end point and writing unit test.
 
-  **Next week:**  Writing unit test for the implemented feature.
+  **Next week:**  Modifying the UPC feature to get more product data (https://www.upcitemdb.com/api/explorer#!/lookup/get_trial_lookup), Implementing 
+                  Facebook and Gmail direct login, and Writing unit test for the implemented feature. 
 
-* **Kavish**: updating testing page  
+* **Kavish**: updating testing page and integrating tota11y gathering report.
 
   **Next week:** continue monitoring the pipelines and help testing team for manual testing.
 
-* **Viyeta**: Worked on the plan for Sprint3. Created project status reports. Conducted Status meetings with the team.
+* **Viyeta**: Worked on the plan for Sprint4. Created project status reports. Conducted Status meetings with the team.
 
-  **Next week:** Working on enhancing test plan and trail of usability testing of the system.
+  **Next week:** Working on enhancing test plan, manually testing the endpoints, and trail of usability testing of the system.
 
 ## Past week team activities:
 
 Description of activities in past week and who was involved
 
-* Working group meeting 03/24/2022 All
-* Status Meeting: 03/29/2022 at 9:30 PM
-* Mid Sprint Status update to professor: 03/31/2022
+* Working group meeting 03/31/2022 All
+* Status Meeting: 04/05/2022 at 9:30 PM
+* End Sprint Status update to professor: 04/07/2022
 
 **Next week Plan:-**
 
-- Todo meeting: 03/31/2022 at 8:30 PM
+- Todo meeting: 04/07/2022 at 8:30 PM
 
-- Status Meeting: 04/05/2022 at 9:30 PM
+- Status Meeting: 04/11/2022 at 9:30 PM
 
-- Sprint 3 Start Status: 04/07/2022
+- Sprint 4 Start Status: 04/14/2022
 
 ## Team Project Decisions:
 
