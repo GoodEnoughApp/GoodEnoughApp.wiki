@@ -49,9 +49,9 @@ The team will continue with the implementation of the Responsive design, updatin
     
   **Next week:** Continue with the responsive design of the application, expense report, Implementing Facebook and Gmail direct login, and offline mode application feature.
 
-* **Farah**: Worked on creation of database, Removing the foreign key from a database, and getting the date endpoint
+* **Farah**: Worked on applying changes to the production database, building the development database, applying changes to the code, bugs fixing, and doing code reviews.
 
-  **Next week:** Writing unit test for the implemented feature, sanity check, and fixing bugs.
+  **Next week:** Writing automated unit tests, sanity checks, and fixing bugs
 
 * **Siddharth**: Worked on editing product end point and writing unit test.
 
