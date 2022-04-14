@@ -52,7 +52,7 @@ The team will continue with the development of the expense report feature, writi
 
 * **Farah**: Worked on code changes with the scheduler due to database changes.
 
-  **Next week:** Bug fixing, Writing unit test for the implemented feature.
+  **Next week:** Applying changes to the report feature, Writing unit test for the implemented feature, and Bug fixing.
 
 * **Siddharth**: Worked on the Enhancing the product detail gathering and writing unit test.
 
