@@ -37,6 +37,9 @@ The application is going to be a 3-layer application, SPA as the client, a serve
 ### Container view
 ![Container View](https://github.com/GoodEnoughApp/GoodEnoughApp/blob/develop/docs/architecture/container-view.jpeg)
 
+#### Scheduler
+![Scheduler Architecture](https://github.com/GoodEnoughApp/GoodEnoughApp/blob/develop/docs/architecture/scheduler-diagram.png)
+
 ## Non-functional requirements
 ### Front-end
 
