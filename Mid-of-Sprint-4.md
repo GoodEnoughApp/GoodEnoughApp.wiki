@@ -50,7 +50,7 @@ The team will continue with the development of the expense report feature, writi
     
   **Next week:** Continue with the expense report and automated testing.
 
-* **Farah**: Worked on solving issue with the scheduler.
+* **Farah**: Worked on code changes with the scheduler due to database changes.
 
   **Next week:** Bug fixing, Writing unit test for the implemented feature.
 
