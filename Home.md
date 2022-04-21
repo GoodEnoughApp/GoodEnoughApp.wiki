@@ -69,4 +69,10 @@ State any assumptions you have about this project.
 3- The products are categories of food. 
 
 4- The expiration date and the product details are printed correctly by the manufacturer.
- 
+
+## Repositories:
+[Frontend reposotory](https://github.com/GoodEnoughApp/GoodEnoughApp)
+
+[Backend reposotory](https://github.com/GoodEnoughApp/GoodEnoughBackend)
+
+[Scheduler reposotory](https://github.com/GoodEnoughApp/GoodEnoughScheduler)
