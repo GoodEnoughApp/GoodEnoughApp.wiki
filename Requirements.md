@@ -16,14 +16,14 @@ _(1=highest, 5=lowest)_
 | Feature | Priority |
 |:--|:--|
 | Enter a product detail manually | 1 |
-| Edit/delete a item or set as used | 1 |
-| Notify the user when a item is about to expire | 2 |
+| Edit/delete a product or set as used | 1 |
+| Notify the user when a product is about to expire | 2 |
 | Scan barcode | 2 |
 | Organize products into categories | 2 |
-| Add expired item to a shopping list  | 2 |
+| Add expired product to a shopping list  | 2 |
 | Estimate the expiration date based on the product category type | 3 |
 | Reminder notification to donate unwanted food before they expire | 3 |
-| Estimate money spent on unused expired items per month | 3 |
+| Estimate money spent on unused expired products per month | 3 |
 | Suggest recipes with serving size before ingredients expire | 4 |
 | Share the shopping list via email with a friend or a family member  | 4 |
 | Provide suggestions on how to properly store and freeze food to make it last longer based on category type | 5 |
@@ -47,5 +47,5 @@ _(1=highest, 5=lowest)_
 | US11 | As a user I want to get recipes suggestions with serving size for the products I have so that I can use them before they got expired.  |
 | US12 | As a user I want to share the shopping list with a family member so that he/she can get a notification of the needed products.  |
 | US13 | As a user I want to have suggestions on how to properly store and freeze food so that to make the products last longer based on category type.|
-| US14 | As a user I want the system to recognize the expiration date using image processing so that to decrease the amount of manually entered data. |
-| US15 | As a user I want the system to recognize product category based on the product name so that to decrease the amount of manually entered data.  |
+| US14 | As a user I want the system to recognize the expiration date using image processing to decrease the amount of manually entered data. |
+| US15 | As a user I want the system to recognize product categories based on the product name so that to decrease the amount of manually entered data.  |
