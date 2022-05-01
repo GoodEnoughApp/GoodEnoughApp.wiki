@@ -64,6 +64,8 @@ Check that the user is able to view the amount of money spent on unused or expir
 > * Check for Stress testing of the application.
 > * Check CPU and memory usage under peak load conditions.
 
+## Usability Testing
+
 # Testing results
 ### Accessibility Test using Tota11y
 Performed accessibility test using Tota11y and found issues with color contrast, screen reader wand, and login page headings.
