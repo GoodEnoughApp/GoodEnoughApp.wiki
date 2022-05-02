@@ -52,6 +52,19 @@ Status meetings were conducted on Thursdays where the whole team reports on stat
 | 1 | Feb 17 | Start |  |  | 
 | 2 | Feb 24 | Mid |  |  | 
 | 3 | Mar 3 | End|  |  | 
+| 4 | Feb 17 | End|  |  |
+| 5 | Feb 24 | End|  |  |
+| 6 | Mar 3 | End|  |  |
+| 7 | Mar 3 | End|  |  |
+| 8 | Mar 3 | End|  |  |
+| Break | Mar 3 | End|  |  |
+| 9 | Mar 3 | End|  |  |
+| 10 | Mar 3 | End|  |  |
+| 11 | Mar 3 | End|  |  |
+| 12 | Mar 3 | End|  |  |
+| 13 | Mar 3 | End|  |  |
+| Break | Mar 3 | End|  |  |
+| 14 | Mar 3 | End|  |  |
 
 
 ## Risks
