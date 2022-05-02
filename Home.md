@@ -47,11 +47,11 @@ Status meetings were conducted on Thursdays where the whole team reports on stat
 ## Timeline and Milestones
 
 
-| Week # | Date | Sprint 1|
-|:--|:--|:-- |
-| 1 | Feb 17 | Start |
-| 2 | Feb 24 | Mid |
-| 3 | Mar 3 | End|
+| Week # | Date | Sprint 1 | Sprint 2 | Sprint 3 | Sprint 4 | Sprint 5 |
+|:--|:--|:-- |:-- |:-- |:-- |:-- |
+| 1 | Feb 17 | Start |  |  | 
+| 2 | Feb 24 | Mid |  |  | 
+| 3 | Mar 3 | End|  |  | 
 
 
 ## Risks
