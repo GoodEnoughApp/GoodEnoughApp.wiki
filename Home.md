@@ -49,22 +49,22 @@ Status meetings were conducted on Thursdays where the whole team reports on stat
 
 | Week # | Date | Sprint 1 | Sprint 2 | Sprint 3 | Sprint 4 | Sprint 5 |
 |:--|:--|:-- |:-- |:-- |:-- |:-- |
-| 1 | Feb 17 | Start |  |  | 
-| 2 | Feb 24 | Mid |  |  | 
-| 3 | Mar 3 | End|  |  | 
-| 4 | Feb 17 | End|  |  |
-| 5 | Feb 24 | End|  |  |
-| 6 | Mar 3 | End|  |  |
+| 1 | Jan 20 | Start |  |  | 
+| 2 | Jan 27 | Mid |  |  | 
+| 3 | Feb 3 | End|  |  | 
+| 4 | Feb 10 | End|  |  |
+| 5 | Feb 17 | End|  |  |
+| 6 | Feb 24 | End|  |  |
 | 7 | Mar 3 | End|  |  |
-| 8 | Mar 3 | End|  |  |
-| Break | Mar 3 | End|  |  |
-| 9 | Mar 3 | End|  |  |
-| 10 | Mar 3 | End|  |  |
-| 11 | Mar 3 | End|  |  |
-| 12 | Mar 3 | End|  |  |
-| 13 | Mar 3 | End|  |  |
-| Break | Mar 3 | End|  |  |
-| 14 | Mar 3 | End|  |  |
+| 8 | Mar 10 | End|  |  |
+| Break | Mar 17 | End|  |  |
+| 9 | Mar 24 | End|  |  |
+| 10 | Mar 31 | End|  |  |
+| 11 | Apr 7 | End|  |  |
+| 12 | Apr 14 | End|  |  |
+| 13 | Apr 21 | End|  |  |
+| Break | Apr 28 | End|  |  |
+| 14 | May 5 | End|  |  |
 
 
 ## Risks
