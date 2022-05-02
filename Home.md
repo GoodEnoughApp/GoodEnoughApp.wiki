@@ -30,21 +30,29 @@ The roles vary for each type of product and, for small project teams, folks will
 ## Communications Plan
 ### Working team meetings
 
-These meetings form the core of the team’s collaboration and can be used for brainstorming, pair-programming, debugging, prototyping, internal reviews of each other’s work, etc. Except for the weekly status meetings, these are done without the manager’s (the instructor) involvement. Often it can be done by the team during the time of the scheduled class while other teams are having status meetings, but this may not be convenient if the team is a hybrid mix where some members are on campus while others are remote.
-
-Whether you have your working meetings during class time or not, each team should also agree upon some recurring time(s) when to meet to work as a group in case it is needed. State here what has been agreed upon for the working team meetings.
+The team conducted meetings internally to the discussion on the implementation of the feature and to identify the solutions in a case of roadblocks.
 
 ### Issues meetings
 
-If a problem does arise, never surprise your manager. Schedule a meeting at his or her earliest convenience. This section describes how alerts will arise and the governance of when to trigger an alert – usually after a discussion at a working team meeting.
+After the spring planning, if a problem does arise, we scheduled another meeting and resolve the queries. 
+
+### Team internal Status meetings
+
+These meetings were conducted every Tuesday at 9:00 PM, in order to get the status update related to that specific sprint, we discussed the concerns that needed to be addressed and then plan for the next sprint. 
 
 ### Status meetings
 
-Status meetings are meetings where the project manager and/or project leader reports on status to the instructor. These will occur weekly over the duration of the project during scheduled class time with the entire team present so they can all speak to any questions of status to the instructor.
+Status meetings were conducted on Thursdays where the whole team reports on status to the instructor. We also used to discuss the new features or areas of improvements required for the application.
 
 ## Timeline and Milestones
 
-Look forward for the next 10 to 13 weeks and plan out a set of target milestones (estimated) that the team expects to meet over the duration of the project, culminating in the final presentation at the end of the semester.
+
+| Week # | Date | Sprint 1|
+|:--|:--|:-- |
+| 1 | Feb 17 | Start |
+| 2 | Feb 24 | Mid |
+| 3 | Mar 3 | End|
+
 
 ## Risks
 
