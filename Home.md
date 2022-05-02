@@ -70,9 +70,12 @@ State any assumptions you have about this project.
 
 4- The expiration date and the product details are printed correctly by the manufacturer.
 
-## Repositories:
+## Repositories
 [Frontend repository](https://github.com/GoodEnoughApp/GoodEnoughApp)
 
 [Backend repository](https://github.com/GoodEnoughApp/GoodEnoughBackend)
 
 [Scheduler repository](https://github.com/GoodEnoughApp/GoodEnoughScheduler)
+
+## Application Site and Demo Video
+https://good-enough.fennex.dev/
