@@ -69,15 +69,13 @@ Status meetings were conducted on Thursdays where the whole team reports on stat
 
 ## Risks
 
-Describe any risks that you see for this project, and how they will be track and monitored.
+1- Task status was monitored by using kanban board which helps to identify waste and optimize processes.
 
-1- Low performance that might slow the software progress; it can be monitored by using kanban board which helps to identify waste and optimize processes.
+2- Code quality was monitored by code reviews and by setting clear coding standards and guides.
 
-2- Poor quality code can occur for a number of reasons; it can be monitored by code reviews and by setting clear coding standards and guides.
+3- Spring schedules were tracked by GitHub project Beta. Timeline and task progress were tracked here.
 
-3- Fail to meet the schedule; can be monitored by planning poker to estimate a relative effort for each user story.
-
-4- Communication issues as we might not be able to frequently meet on campus. Accordingly, we can use online meeting tools such as Google Meetings and Zoom.
+4- For continuous Communication, we used online meeting tools such as Google Meetings and Zoom.
 
 ## Assumptions
 
