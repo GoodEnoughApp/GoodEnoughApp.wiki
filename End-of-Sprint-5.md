@@ -30,58 +30,49 @@
 
 ## Current Project Status:
 
-Responsive design, and get date endpoint is completed. Enhancement of the product detail gathering is done locally we will need to deploy and run the test.
+We have completed development of the all the desired features.
 
 ## Team Status Summary:
-The team will continue with the development of the expense report feature, writing unit tests, and monitoring the CI/CD pipeline. Also, resolving any issues identified in the application.
-
-## Team Goals for the upcoming week: 
-- Integration of expense report feature on the front end.
-- Enhancing the product detail gathering.
-- Writing unit tests.
-
+The team has completed all the features and tested the application. resolved the bugs and moved the working staging copy to production.
 
 ## Individual Team Member Status:
 
-* **Jose**: Working on setting up icons for each category.
-    
-  **Next week:** Continue with the expense report and automated testing.
+* **Jose**: Worked on the expense report and automated testing.
 
-* **Farah**: Applied changes to the report feature and bug solving.
+* **Farah**: Writing unit tests and bug solving.
 
-  **Next week:** Continue Writing unit tests for the implemented feature and Bug fixing.
+* **Siddharth**: Writing unit tests and bug solving.
 
-* **Siddharth**: Worked on the Enhancing the product detail gathering.
+* **Kavish**: Manually testing the application and monitoring the pipelines.
 
-  **Next week:**  Continue Writing unit tests for the implemented feature and deploy the Enhancing the product detail gathering endpoint on staging.
-
-* **Kavish**: Manually testing the application.
-
-  **Next week:** Resolve the issue that occurred on the pipeline due to Heroku. Then continue monitoring the pipelines and manual testing the 
-                 application.
-
-* **Viyeta**: Worked on the plan for Sprint5. Created project status reports. Conducted Status meetings with the team and running manual test on the 
+* **Viyeta**: Worked on the Final report. Created project status reports. Conducted Status meetings with the team and ran manual test on the 
               features developed.
-
-  **Next week:** Working on enhancing the test plan and trail of usability testing of the system.
 
 ## Past week team activities:
 
 Description of activities in the past week and who was involved
 
-* Working group meeting 04/15/2022 All
-* Status Meeting: 04/19/2022 at 9:30 PM
-* Mid Sprint Status update to professor: 04/21/2022
-
-**Next week Plan:-**
-
-- Todo meeting: 04/21/2022 at 8:30 PM
-
-- Status Meeting: 04/26/2022 at 9:30 PM
+* Working group meeting 04/28/2022 All
+* Presentation preparation Meeting: 05/01/2022 at 8:00 PM
+* Status Meeting: 05/03/2022 at 9:30 PM
+* Final Presentation: 05/05/2022
 
 
 ## Team Project Decisions:
-We have planned to implement the direct login with Facebook and Google accounts.
+We have removed the user stories estimating the expiration date based on the product category type, recipes suggestions with serving size for the products, suggestions on how to properly store and freeze food, a system to recognize the expiration date using image processing, and a system to recognize product category based on the product name.
 
-## Other Comments:
-No other comments
+Since We wanted to keep the application simple and user-friendly and not add irrelevant options and overwhelm the user.
+
+## Conclusion
+- This software will helps users to keep track of all the food items.
+- User will be able to scan, add, edit, and delete the product. 
+- Users will get notified before the product expires so that they can either use it or donate it. By doing this they can avoid food wastage.
+- User will also be able to view the report containing expired and used product expenditures.
+- Users will be able to manage and update their profiles.
+- Users can add the product to the shopping list
+- Users can also share shopping lists with family and friends.
+- We have added all the relevant features in order to make this application easy to use and handy.
+- We have tried our best to follow the latest processes used for the development and management of the project.
+
+## Acknowledgments
+We would like to thank Professor Richard Kempinski for his guidance and encouragement throughout the project. He always helped in all possible ways.
