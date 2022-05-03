@@ -54,6 +54,9 @@ US09 Estimation of the money spent on expired products
 
 Check that the user is able to view the amount of money spent on unused or expired products
 
+## Unit Testing
+> * After development of each feature team wrote unit tests for each feature.
+
 ## Regression Testing
 During each sprint, once the features were moved to the development branch. We run the regression test two ways:
 > * By running all the API in Postman and performing both negative and positive testing.
