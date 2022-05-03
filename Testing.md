@@ -64,7 +64,10 @@ Check that the user is able to view the amount of money spent on unused or expir
 > * Check for Stress testing of the application.
 > * Check CPU and memory usage under peak load conditions.
 
+https://github.com/GoodEnoughApp/GoodEnoughApp/tree/main/docs/testing
+
 ## Usability Testing
+https://github.com/GoodEnoughApp/GoodEnoughApp/tree/main/docs/testing
 
 # Testing results
 ### Accessibility Test using Tota11y
