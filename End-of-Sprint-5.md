@@ -78,5 +78,8 @@ Since We wanted to keep the application simple and user-friendly and not add irr
 - We have added all the relevant features in order to make this application easy to use and handy.
 - We have tried our best to follow the latest processes used for the development and management of the project.
 
+## Application Site and Demo Video
+https://good-enough.fennex.dev/
+
 ## Acknowledgments
 We would like to thank Professor Richard Kempinski for his guidance and encouragement throughout the project. He always helped in all possible ways.
