@@ -67,8 +67,18 @@ Check that the user is able to view the amount of money spent on unused or expir
 https://github.com/GoodEnoughApp/GoodEnoughApp/tree/main/docs/testing
 
 ## Usability Testing
+
+The purpose of the Usability test is to confirm that the system is operational and can be used. During this test, end-users (customers) will run the application and provide their feedback based on the experience they have while using the application.
+
+Participants:
+We took feedback from 15 end-users.
+
+Methodology:
+We created a Google form and provided a brief URL of the application. The Users started running the application and then took up Google Survey and shared their feedback.
+
+You can find the report in the below-mentioned link:
 https://github.com/GoodEnoughApp/GoodEnoughApp/tree/main/docs/testing
 
-# Testing results
-### Accessibility Test using Tota11y
+
+## Accessibility Test using Tota11y
 Performed accessibility test using Tota11y and found issues with color contrast, screen reader wand, and login page headings.
