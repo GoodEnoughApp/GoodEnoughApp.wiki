@@ -48,6 +48,10 @@ The team has completed all the features and tested the application. resolved the
 * **Viyeta**: Worked on the Final report. Created project status reports. Conducted Status meetings with the team and ran manual test on the 
               features developed.
 
+## Software model used: Agile Model
+![Agile_Model](https://user-images.githubusercontent.com/82687478/166516573-51c2577b-4afc-4225-928a-943b03a7b561.PNG)
+
+
 ## Past week team activities:
 
 Description of activities in the past week and who was involved
