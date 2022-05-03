@@ -30,40 +30,39 @@
 
 ## Current Project Status:
 
-Responsive design, and get date endpoint is completed. Enhancement of the product detail gathering is done locally we will need to deploy and run the test.
+The team is working on bug resolution. Enhancement of the product detail gathering is completed. We will test everything on development and then we will deploy it in production and run the final test.
 
 ## Team Status Summary:
 The team will continue with the development of the expense report feature, writing unit tests, and monitoring the CI/CD pipeline. Also, resolving any issues identified in the application.
 
 ## Team Goals for the upcoming week: 
 - Integration of expense report feature on the front end.
-- Enhancing the product detail gathering.
 - Writing unit tests.
 
 
 ## Individual Team Member Status:
 
-* **Jose**: Working on setting up icons for each category.
+* **Jose**: Working on the expense report feature. Writing unit testing.
     
-  **Next week:** Continue with the expense report and automated testing.
+  **Next week:** Deploy the expense report and write automated testing.
 
-* **Farah**: Applied changes to the report feature and bug solving.
+* **Farah**: Bug solving and writing unit test.
 
-  **Next week:** Continue Writing unit tests for the implemented feature and Bug fixing.
+  **Next week:** Continue Writing unit tests and Bug fixing.
 
 * **Siddharth**: Worked on the Enhancing the product detail gathering.
 
-  **Next week:**  Continue Writing unit tests for the implemented feature and deploy the Enhancing the product detail gathering endpoint on staging.
+  **Next week:**  Continue Writing unit tests and deploy the Enhancing the product detail gathering endpoint on staging.
 
 * **Kavish**: Manually testing the application.
 
   **Next week:** Resolve the issue that occurred on the pipeline due to Heroku. Then continue monitoring the pipelines and manual testing the 
                  application.
 
-* **Viyeta**: Worked on the plan for Sprint5. Created project status reports. Conducted Status meetings with the team and running manual test on the 
+* **Viyeta**: Created project status reports. Conducted Status meetings with the team and ran the manual test on the 
               features developed.
 
-  **Next week:** Working on enhancing the test plan and trail of usability testing of the system.
+  **Next week:** Trail of usability testing of the system. Updating final report.
 
 ## Past week team activities:
 
@@ -73,7 +72,7 @@ Description of activities in the past week and who was involved
 * Status Meeting: 04/19/2022 at 9:30 PM
 * Mid Sprint Status update to professor: 04/21/2022
 
-**Next week Plan:-**
+**Next week's Plan:-**
 
 - Todo meeting: 04/21/2022 at 8:30 PM
 
@@ -81,7 +80,6 @@ Description of activities in the past week and who was involved
 
 
 ## Team Project Decisions:
-We have planned to implement the direct login with Facebook and Google accounts.
 
 ## Other Comments:
 No other comments
