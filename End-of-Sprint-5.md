@@ -30,7 +30,7 @@
 
 ## Current Project Status:
 
-We have completed development of the all the desired features.
+We have completed development of the all the desired features. We performed Usability testing and here is the survey link https://github.com/GoodEnoughApp/GoodEnoughApp/tree/main/docs/testing
 
 ## Team Status Summary:
 The team has completed all the features and tested the application. resolved the bugs and moved the working staging copy to production.
