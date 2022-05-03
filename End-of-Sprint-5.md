@@ -48,7 +48,7 @@ The team has completed all the features and tested the application. resolved the
 * **Viyeta**: Worked on the Final report. Created project status reports. Conducted Status meetings with the team and ran the manual test on the 
               features developed.
 
-## Software model used: Agile Model
+## Software Development Life Cycle:
 ![model](https://user-images.githubusercontent.com/82687478/166516960-16955370-3f0a-435b-bf1d-541daa715a23.PNG)
 
 
