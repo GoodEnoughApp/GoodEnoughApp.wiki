@@ -21,7 +21,7 @@ US02 Sign-Up and Sign-In Page
 
 Check that the new user is successfully able to enter the site by creating a new account.
 > * User enters the application URL.
-> * If new user, then they should be able to register a new account successfully.
+> * If new users, then they should be able to register a new account successfully.
 > * Check if the verification code is received.
 > * Check if the user can successfully sign in
 
@@ -50,19 +50,6 @@ Check that the user is able to edit, view, select, and delete the shopping list 
 > * The user can mark the products that they have shopped from the shopping list
 > * Check if the products get updated as user commands successfully
 
-US0 Share the shopping list with a friend or a family member
-
-Check that the user is able to share the shopping list
-> * Run the application and select Shop
-> * Click on share button on the top right section of the page
-> * Share the shopping list with friends or family or add it to notes
-
-US0 Reminder notification to donate unwanted food before they expire
-
-Notify the user about products that are about to expire
-> * Run the application and add the product
-> * The user receives a notification X days before the product expiry date so that they can either donate or use the product
-
 US09 Estimation of the money spent on expired products 
 
 Check that the user is able to view the amount of money spent on unused or expired products
@@ -70,6 +57,19 @@ Check that the user is able to view the amount of money spent on unused or expir
 > * By default, the current week's spending report will be displayed
 > * The user can manually select a particular date or range of dates that they want to see the report of estimated money spend on products
 > * The report displays both estimates of money spent on used and expired products
+
+US10 Reminder notification to donate unwanted food before they expire
+
+Notify the user about products that are about to expire
+> * Run the application and add the product
+> * The user receives a notification X days before the product expiry date so that they can either donate or use the product
+
+US12 Share the shopping list with a friend or a family member
+
+Check that the user is able to share the shopping list
+> * Run the application and select Shop
+> * Click on the share button on the top right section of the page
+> * Share the shopping list with friends or family or add it to notes
 
 
 ## Unit Testing
